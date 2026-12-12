@@ -5,8 +5,7 @@ Status: **design/roadmap document — statements below are either recorded fact
 in the future sections is implemented or committed to a date.**
 
 Companion repo idea: a standalone drone-domain Agent Harness is a
-**candidate** (section D), now named **NavWeave** (future independent
-repository, not yet created). NavWeave plans and reviews missions; mavctl
+**candidate** (section D), now named **NavWeave** (public POC repository created at LeaderOnePro/NavWeave). NavWeave plans and reviews missions; mavctl
 executes them safely. The NavWeave name was selected after preliminary
 public availability research. No obvious GitHub, npm, or PyPI conflict
 was found during that research. Domain registration status and formal
