@@ -8,8 +8,8 @@
 
 ```text
 ┌────────────────────────────┐
-│  NavWeave（未来独立仓库，    │   已命名、尚未创建；见 roadmap §D
-│  尚未创建）                  │
+│  NavWeave（公开 POC 仓库，   │   LeaderOnePro/NavWeave 公开 POC 仓库（https://github.com/LeaderOnePro/NavWeave）已创建，当前处于早期 POC / mock 与本地 dry-run 规划阶段；见 roadmap §D
+│  已创建，早期 POC 规划）     │
 │  / RL / 编排层（探索性）     │
 └─────────────┬──────────────┘
               │  通过 CLI / --json 驱动（agent-first 契约）
@@ -105,7 +105,7 @@ mavctl
 | health guard（advisory / hard rejection） | 未实现（observe-only v1 观察已实现） | Issue #4：observe → validate → advisory → 可能的 hard guard |
 | Windows 原生 daemon IPC | 未实现 | Issue #19：design-only |
 | parameters / 日志下载 / geofence / 固件刷写 / 多载具 | 未实现 | Phase 4 候选（roadmap §C） |
-| NavWeave（未来独立仓库，尚未创建） | 未启动（已命名） | roadmap §D 候选；任务规划/预览/地图选点属于 NavWeave，mavctl 保持可独立被 CLI / Agent / shell 使用 |
+| NavWeave（公开 POC 仓库 `LeaderOnePro/NavWeave` 已创建：https://github.com/LeaderOnePro/NavWeave） | 早期 POC / mock 与本地 dry-run 规划阶段 | roadmap §D 候选；任务规划/预览/地图选点属于 NavWeave，mavctl 保持可独立被 CLI / Agent / shell 使用 |
 | RL / 强化学习方向 | 未启动 | roadmap §F 探索性记录 |
 
 ## 6. 验证边界与诚实声明
@@ -127,7 +127,7 @@ mavctl
 | Health validate/advisory（v1 observe-only 已完成） | 观察已实现并经 SITL 验证（2 Hz） | 跨固件版本取证 flag→状态映射表 | 中 |
 | mission pause/resume/stop | 未实现 | Issue #21 取消契约（与 supersession 的关系） | 中 |
 | Windows 原生 daemon IPC | design-only（Issue #19） | 平台决策（命名管道/服务形态） | 中-大 |
-| NavWeave POC（未来独立仓库，尚未创建） | 已命名，未启动 | mavctl CLI/--json 契约已足够稳定；NavWeave 不直接 import pymavlink、不重实现 mavctl guards/ACK handling/mission protocol/operation model；初期仅 SITL | 中 |
+| NavWeave POC（`LeaderOnePro/NavWeave` 公开 POC 仓库已创建：https://github.com/LeaderOnePro/NavWeave） | 早期 POC / mock 与本地 dry-run 规划阶段 | mavctl CLI/--json 契约已足够稳定；NavWeave 不直接 import pymavlink、不重实现 mavctl guards/ACK handling/mission protocol/operation model；初期仅 SITL | 中 |
 
 （顺序不代表承诺；任何 health 相关工作都遵循
 `docs/design/vehicle-health-prearm-v1.md` 的渐进路线：
@@ -150,4 +150,4 @@ observe → validate → advisory → 可能的 hard guard。）
 
 > 注：NavWeave 名称基于初步公开可用性调研选定。GitHub、npm 和 PyPI 未
 > 发现明显冲突信号；域名注册状态和正式商标检索仍需由项目所有者在创建
-> 仓库或商业化前自行确认。仓库尚未创建。
+> 仓库或商业化前自行确认。LeaderOnePro/NavWeave 公开 POC 仓库（https://github.com/LeaderOnePro/NavWeave）已创建，当前处于早期 POC / mock 与本地 dry-run 规划阶段。
