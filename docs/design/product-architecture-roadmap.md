@@ -11,7 +11,7 @@ executes them safely. The NavWeave name was selected after preliminary
 public availability research. No obvious GitHub, npm, or PyPI conflict
 was found during that research. Domain registration status and formal
 trademark clearance remain owner responsibilities before repository
-creation or commercial use. No repository has been created.
+creation or commercial use. The public POC repository LeaderOnePro/NavWeave (https://github.com/LeaderOnePro/NavWeave) has been created, and is currently in an early POC / mock and local dry-run planning stage.
 
 ---
 
@@ -204,15 +204,15 @@ list below is kept as designed.
 
 ---
 
-## D. NavWeave — Drone Agent Harness concept (named; repo not yet created)
+## D. NavWeave — Drone Agent Harness concept (named; public POC repo created: LeaderOnePro/NavWeave)
 
-A **separate, future repository** named **NavWeave** (selected 2026-10;
-the repository does not exist yet). Candidate layering:
+A **separate repository** named **NavWeave** (selected 2026-10;
+public POC repository LeaderOnePro/NavWeave at https://github.com/LeaderOnePro/NavWeave is created, currently in early POC / mock and local dry-run planning stage). Candidate layering:
 
 ```text
-User / map / conversation UI          ← NavWeave (future repo, not created)
+User / map / conversation UI          ← NavWeave (public POC repo, early POC / mock & dry-run planning)
         ↓
-Agent orchestration / planning        ← NavWeave (future repo, not created)
+Agent orchestration / planning        ← NavWeave (public POC repo, early POC / mock & dry-run planning)
         ↓
 mavctl execution and safety layer     ← this repo (existing)
         ↓
